@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inso-els"
+version = "0.5.2"
+description = "Zero-dependency Python client for the Error Logs Service (ELS) — non-blocking capture, background batching, retry, disk buffering and a logging handler."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "INSOWEB" }]
+keywords = [
+    "error-tracking",
+    "error-monitoring",
+    "error-logging",
+    "observability",
+    "logging",
+    "monitoring",
+    "els",
+    "inso",
+    "insoweb",
+    "zero-dependencies",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: System :: Logging",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Intended Audience :: Developers",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://els.insoweb.ru"
+Repository = "https://github.com/official-inso/els-python"
+
+[tool.setuptools.packages.find]
+include = ["inso_els*"]
